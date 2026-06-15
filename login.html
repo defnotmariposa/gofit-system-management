@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Gym Template">
+    <meta name="keywords" content="Gym, unica, creative, html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Login | GoFit</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css?family=Muli:300,400,500,600,700,800,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Oswald:300,400,500,600,700&display=swap" rel="stylesheet">
+
+    <!-- Css Styles -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
+    <link rel="stylesheet" href="css/font-awesome.min.css" type="text/css">
+    <link rel="stylesheet" href="css/flaticon.css" type="text/css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css" type="text/css">
+    <link rel="stylesheet" href="css/barfiller.css" type="text/css">
+    <link rel="stylesheet" href="css/magnific-popup.css" type="text/css">
+    <link rel="stylesheet" href="css/slicknav.min.css" type="text/css">
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <script src="js/auth.js"></script>
+</head>
+
+<body>
+    <!-- Login Section Begin -->
+    <!-- Using a new class auth-hero for the background -->
+    <section class="auth-hero set-bg" data-setbg="img/breadcrumb/classes-breadcrumb.jpg" style="padding-top: 0;">
+        <div class="auth-overlay"></div> <!-- Gradient overlay -->
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-5">
+                    <div class="auth-card">
+                        <div class="auth-header text-center">
+                            <a href="index.html"><img src="img/logo.png" alt="GoFit" class="mb-4"
+                                    style="max-height: 50px;"></a>
+                            <h3>Welcome Back</h3>
+                            <p>Login to continue your fitness journey</p>
+                        </div>
+                        <form class="auth-form" onsubmit="Auth.login(event)">
+                            <div class="form-group">
+                                <label for="email"><i class="fa fa-envelope-o"></i> Email Address</label>
+                                <input type="email" id="email" class="form-control-styled"
+                                    placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="password"><i class="fa fa-lock"></i> Password</label>
+                                <input type="password" id="password" class="form-control-styled"
+                                    placeholder="Enter your password" required>
+                            </div>
+                            <div class="form-check d-flex justify-content-between align-items-center mb-4">
+                                <div class="custom-control custom-checkbox">
+                                    <input type="checkbox" class="custom-control-input" id="remember-me">
+                                    <label class="custom-control-label" for="remember-me">Remember Me</label>
+                                </div>
+                                <a href="forgot-password.html" class="forgot-link">Forgot Password?</a>
+                            </div>
+                            <button type="submit" class="btn-gradient w-100">Login Now</button>
+
+                            <div class="social-login text-center mt-4">
+                                <span class="or-divider">OR</span>
+                                <div class="social-btns mt-3">
+                                    <a href="https://www.facebook.com/" class="social-btn facebook"><i
+                                            class="fa fa-facebook"></i></a>
+                                    <a href="https://www.google.com/" class="social-btn google"><i
+                                            class="fa fa-google"></i></a>
+                                </div>
+                            </div>
+
+                            <div class="text-center mt-4 auth-footer">
+                                <p>Don't have an account? <a href="signup.html">Sign Up Free</a></p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Login Section End -->
+
+    <!-- Js Plugins -->
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/masonry.pkgd.min.js"></script>
+    <script src="js/jquery.barfiller.js"></script>
+    <script src="js/jquery.slicknav.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+
+</html>

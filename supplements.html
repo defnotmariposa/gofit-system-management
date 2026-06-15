@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Gym Template">
+    <meta name="keywords" content="Gym, unica, creative, html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Supplements | GoFit</title>
+    <meta name="description" content="GoFit Gym: Fitness plans, class booking, progress tracking, and fitness shop">
+    <meta name="keywords" content="GoFit, gym, fitness, workout, classes, supplements, merchandise">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css?family=Muli:300,400,500,600,700,800,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Oswald:300,400,500,600,700&display=swap" rel="stylesheet">
+
+    <!-- Css Styles -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
+    <link rel="stylesheet" href="css/font-awesome.min.css" type="text/css">
+    <link rel="stylesheet" href="css/flaticon.css" type="text/css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css" type="text/css">
+    <link rel="stylesheet" href="css/barfiller.css" type="text/css">
+    <link rel="stylesheet" href="css/magnific-popup.css" type="text/css">
+    <link rel="stylesheet" href="css/slicknav.min.css" type="text/css">
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <script src="js/auth.js"></script>
+</head>
+
+<body>
+    <!-- Page Preloder -->
+    <div id="preloder">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Offcanvas Menu Section Begin -->
+    <div class="offcanvas-menu-overlay"></div>
+    <div class="offcanvas-menu-wrapper">
+        <div class="canvas-close">
+            <i class="fa fa-close"></i>
+        </div>
+        <div class="canvas-search search-switch">
+            <i class="fa fa-search"></i>
+        </div>
+        <nav class="canvas-menu mobile-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">Fitness Plan</a>
+                    <ul class="dropdown">
+                        <li><a href="fitness-plans.html">Fitness Plans</a></li>
+                        <li><a href="classes-booking.html">Book Class</a></li>
+                    </ul>
+                </li>
+                <li><a href="timetable.html">Class Timetable</a>
+                </li>
+                <li><a href="#">Shop With Us</a>
+                    <ul class="dropdown">
+                        <li><a href="supplements.html">Supplements & Protein</a></li>
+                        <li><a href="merchandise.html">Merchandise</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+        <div id="mobile-menu-wrap"></div>
+        <div class="canvas-social">
+            <a href="https://www.facebook.com/"><i class="fa fa-facebook"></i></a>
+            <a href="https://www.youtube.com/"><i class="fa fa-youtube-play"></i></a>
+            <a href="https://www.instagram.com/accounts/login/?hl=en"><i class="fa fa-instagram"></i></a>
+        </div>
+    </div>
+    <!-- Offcanvas Menu Section End -->
+
+    <!-- Header Section Begin -->
+    <header class="header-section">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="logo">
+                        <a href="./index.html">
+                            <img src="img/logo.png" alt="">
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <nav class="nav-menu">
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="fitness_plans.html">Fitness Plan</a>
+                                <ul class="dropdown">
+                                    <li><a href="fitness_plans.html">Fitness Plans</a></li>
+                                    <li><a href="booking.html">Book a Class</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="timetable.html">Class Timetable</a>
+                            </li>
+                            <li class="active"><a href="supplements.html">Shop With Us</a>
+                                <ul class="dropdown">
+                                    <li class="active"><a href="supplements.html">Supplements & Protein</a></li>
+                                    <li><a href="merchandise.html">Merchandise</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </nav>
+
+                </div>
+                <div class="col-lg-3">
+                    <div class="top-option">
+                        <div class="to-search search-switch">
+                            <i class="fa fa-search"></i>
+                        </div>
+                        <div class="to-social">
+                            <a href="cart.html" style="position: relative; margin-right: 15px;">
+                                <i class="fa fa-shopping-cart"></i>
+                                <span id="cart-count"
+                                    style="display: none; position: absolute; top: -8px; right: -10px; background: #f36100; color: #fff; font-size: 10px; padding: 2px 5px; border-radius: 50%;">0</span>
+                            </a>
+                            <a href="customer.html" class="user-login"><i class="fa fa-user"></i></a>
+                            <a href="#" onclick="Auth.logout(); return false;"
+                                style="margin-left: 15px; color: #fff;"><i class="fa fa-sign-out"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="canvas-open">
+                <i class="fa fa-bars"></i>
+            </div>
+        </div>
+    </header>
+    <!-- Header End -->
+
+    <!-- Breadcrumb Section Begin -->
+    <section class="breadcrumb-section set-bg" data-setbg="img/breadcrumb/supplements-bg.png">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <div class="breadcrumb-text">
+                        <h2>Supplements</h2>
+                        <div class="bt-option">
+                            <a href="./index.html">Home</a>
+                            <a href="#">Shop</a>
+                            <span>Supplements</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Breadcrumb Section End -->
+
+    <!-- Supplements Section Begin -->
+    <section class="merchandise-section spad">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="section-title">
+                        <span>Shop With Us</span>
+                        <h2>SUPPLEMENTS</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <!-- 1. Whey Protein -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-item">
+                        <div class="pi-pic">
+                            <a href="#" data-toggle="modal" data-target="#modal-whey">
+                                <img src="img/shop/whey.png" alt="Whey Protein Isolate" class="merch-img">
+                            </a>
+                        </div>
+                        <div class="pi-text">
+                            <h5>Whey Protein Isolate (Chocolate)</h5>
+                            <div class="price">RM 150.00</div>
+                            <a href="#" class="primary-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- 2. Mass Gainer -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-item">
+                        <div class="pi-pic">
+                            <a href="#" data-toggle="modal" data-target="#modal-mass">
+                                <img src="img/shop/mass_gainer.png" alt="Mass Gainer" class="merch-img">
+                            </a>
+                        </div>
+                        <div class="pi-text">
+                            <h5>Mass Gainer (Vanilla)</h5>
+                            <div class="price">RM 180.00</div>
+                            <a href="#" class="primary-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- 3. Creatine -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-item">
+                        <div class="pi-pic">
+                            <a href="#" data-toggle="modal" data-target="#modal-creatine">
+                                <img src="img/shop/creatine.png" alt="Creatine Monohydrate" class="merch-img">
+                            </a>
+                        </div>
+                        <div class="pi-text">
+                            <h5>Creatine Monohydrate</h5>
+                            <div class="price">RM 60.00</div>
+                            <a href="#" class="primary-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- 4. Pre-Workout -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-item">
+                        <div class="pi-pic">
+                            <a href="#" data-toggle="modal" data-target="#modal-preworkout">
+                                <img src="img/shop/preworkout.png" alt="Pre-Workout" class="merch-img">
+                            </a>
+                        </div>
+                        <div class="pi-text">
+                            <h5>Pre-Workout (Fruit Punch)</h5>
+                            <div class="price">RM 90.00</div>
+                            <a href="#" class="primary-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- 5. BCAA -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-item">
+                        <div class="pi-pic">
+                            <a href="#" data-toggle="modal" data-target="#modal-bcaa">
+                                <img src="img/shop/bcaa.png" alt="BCAA Powder" class="merch-img">
+                            </a>
+                        </div>
+                        <div class="pi-text">
+                            <h5>BCAA Powder (Lemon Lime)</h5>
+                            <div class="price">RM 75.00</div>
+                            <a href="#" class="primary-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- 6. Multivitamin -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-item">
+                        <div class="pi-pic">
+                            <a href="#" data-toggle="modal" data-target="#modal-multi">
+                                <img src="img/shop/multivitamin.png" alt="Multivitamin Complex" class="merch-img">
+                            </a>
+                        </div>
+                        <div class="pi-text">
+                            <h5>Multivitamin Complex</h5>
+                            <div class="price">RM 45.00</div>
+                            <a href="#" class="primary-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- 7. Omega-3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-item">
+                        <div class="pi-pic">
+                            <a href="#" data-toggle="modal" data-target="#modal-omega">
+                                <img src="img/shop/omega3.png" alt="Omega-3 Fish Oil" class="merch-img">
+                            </a>
+                        </div>
+                        <div class="pi-text">
+                            <h5>Omega-3 Fish Oil</h5>
+                            <div class="price">RM 55.00</div>
+                            <a href="#" class="primary-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- 8. ZMA -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-item">
+                        <div class="pi-pic">
+                            <a href="#" data-toggle="modal" data-target="#modal-zma">
+                                <img src="img/shop/zma.png" alt="ZMA Sleep Support" class="merch-img">
+                            </a>
+                        </div>
+                        <div class="pi-text">
+                            <h5>ZMA (Sleep Recovery)</h5>
+                            <div class="price">RM 65.00</div>
+                            <a href="#" class="primary-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- 9. Casein -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-item">
+                        <div class="pi-pic">
+                            <a href="#" data-toggle="modal" data-target="#modal-casein">
+                                <img src="img/shop/casein.png" alt="Casein Protein" class="merch-img">
+                            </a>
+                        </div>
+                        <div class="pi-text">
+                            <h5>Casein Protein (Night)</h5>
+                            <div class="price">RM 160.00</div>
+                            <a href="#" class="primary-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Supplements Section End -->
+
+    <!-- Modals -->
+    <!-- Whey Protein Modal -->
+    <div class="modal fade" id="modal-whey" tabindex="-1" role="dialog" aria-labelledby="modalWheyLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content" style="background: #151515; border: 1px solid #f36100; color: #fff;">
+                <div class="modal-header" style="border-bottom: 1px solid #333;">
+                    <h5 class="modal-title" id="modalWheyLabel" style="color: #ffffff;">Whey Protein Isolate</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="color: #fff;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/shop/whey.png" alt="Whey Protein" class="img-fluid mb-3" style="max-height: 250px;">
+                    <h5 style="color: #f36100; margin-bottom: 10px;">Benefits</h5>
+                    <p>Promotes lean muscle growth, rapid recovery, and provides high-quality protein absorption.</p>
+                    <h5 style="color: #f36100; margin-bottom: 10px;">Weight / Volume</h5>
+                    <p style="font-weight: bold; margin-bottom: 20px;">2.2 kg (5 lbs)</p>
+                    <div class="price mb-3" style="color: #f36100; font-size: 1.5rem; font-weight: 700;">RM 150.00</div>
+                    <!-- <button type="button" class="primary-btn" style="border:none; width: 80%;">Add to Cart</button> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mass Gainer Modal -->
+    <div class="modal fade" id="modal-mass" tabindex="-1" role="dialog" aria-labelledby="modalMassLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content" style="background: #151515; border: 1px solid #f36100; color: #fff;">
+                <div class="modal-header" style="border-bottom: 1px solid #333;">
+                    <h5 class="modal-title" id="modalMassLabel" style="color: #ffffff;">Mass Gainer</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="color: #fff;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/shop/mass_gainer.png" alt="Mass Gainer" class="img-fluid mb-3"
+                        style="max-height: 250px;">
+                    <h5 style="color: #f36100; margin-bottom: 10px;">Benefits</h5>
+                    <p>High-calorie formula suitable for bulking, increasing muscle mass, and fueling intense workouts.
+                    </p>
+                    <h5 style="color: #f36100; margin-bottom: 10px;">Weight / Volume</h5>
+                    <p style="font-weight: bold; margin-bottom: 20px;">5.4 kg (12 lbs)</p>
+                    <div class="price mb-3" style="color: #f36100; font-size: 1.5rem; font-weight: 700;">RM 180.00</div>
+                    <button type="button" class="primary-btn" style="border:none; width: 80%;">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Creatine Modal -->
+    <div class="modal fade" id="modal-creatine" tabindex="-1" role="dialog" aria-labelledby="modalCreatineLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content" style="background: #151515; border: 1px solid #f36100; color: #fff;">
+                <div class="modal-header" style="border-bottom: 1px solid #333;">
+                    <h5 class="modal-title" id="modalCreatineLabel" style="color: #ffffff;">Creatine Monohydrate</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="color: #fff;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/shop/creatine.png" alt="Creatine" class="img-fluid mb-3" style="max-height: 250px;">
+                    <h5 style="color: #f36100; margin-bottom: 10px;">Benefits</h5>
+                    <p>Enhances strength and power output, improves muscle volume, and aids in high-intensity
+                        performance.</p>
+                    <h5 style="color: #f36100; margin-bottom: 10px;">Weight / Volume</h5>
+                    <p style="font-weight: bold; margin-bottom: 20px;">300g (60 Servings)</p>
+                    <div class="price mb-3" style="color: #f36100; font-size: 1.5rem; font-weight: 700;">RM 60.00</div>
+                    <button type="button" class="primary-btn" style="border:none; width: 80%;">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pre-Workout Modal -->
+    <div class="modal fade" id="modal-preworkout" tabindex="-1" role="dialog" aria-labelledby="modalPreLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content" style="background: #151515; border: 1px solid #f36100; color: #fff;">
+                <div class="modal-header" style="border-bottom: 1px solid #333;">
+                    <h5 class="modal-title" id="modalPreLabel" style="color: #ffffff;">Pre-Workout</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="color: #fff;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/shop/preworkout.png" alt="Pre-Workout" class="img-fluid mb-3"
+                        style="max-height: 250px;">
+                    <h5 style="color: #f36100; margin-bottom: 10px;">Benefits</h5>
+                    <p>Boosts energy, sharpens focus, and increases endurance for your most grueling workout sessions.
+                    </p>
+                    <h5 style="color: #f36100; margin-bottom: 10px;">Weight / Volume</h5>
+                    <p style="font-weight: bold; margin-bottom: 20px;">300g (30 Servings)</p>
+                    <div class="price mb-3" style="color: #f36100; font-size: 1.5rem; font-weight: 700;">RM 90.00</div>
+                    <button type="button" class="primary-btn" style="border:none; width: 80%;">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BCAA Modal -->
+    <div class="modal fade" id="modal-bcaa" tabindex="-1" role="dialog" aria-labelledby="modalBcaaLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content" style="background: #151515; border: 1px solid #f36100; color: #fff;">
+                <div class="modal-header" style="border-bottom: 1px solid #333;">
+                    <h5 class="modal-title" id="modalBcaaLabel" style="color: #ffffff;">BCAA Powder</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="color: #fff;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/shop/bcaa.png" alt="BCAA" class="img-fluid mb-3" style="max-height: 250px;">
+                    <h5 style="color: #f36100; margin-bottom: 10px;">Benefits</h5>
+                    <p>Reduces muscle fatigue, minimizes muscle breakdown, and supports recovery during and after
+                        workouts.</p>
+                    <h5 style="color: #f36100; margin-bottom: 10px;">Weight / Volume</h5>
+                    <p style="font-weight: bold; margin-bottom: 20px;">400g (50 Servings)</p>
+                    <div class="price mb-3" style="color: #f36100; font-size: 1.5rem; font-weight: 700;">RM 75.00</div>
+                    <button type="button" class="primary-btn" style="border:none; width: 80%;">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Multivitamin Modal -->
+    <div class="modal fade" id="modal-multi" tabindex="-1" role="dialog" aria-labelledby="modalMultiLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content" style="background: #151515; border: 1px solid #f36100; color: #fff;">
+                <div class="modal-header" style="border-bottom: 1px solid #333;">
+                    <h5 class="modal-title" id="modalMultiLabel" style="color: #ffffff;">Multivitamin Complex</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="color: #fff;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/shop/multivitamin.png" alt="Multivitamin" class="img-fluid mb-3"
+                        style="max-height: 250px;">
+                    <h5 style="color: #f36100; margin-bottom: 10px;">Benefits</h5>
+                    <p>Fills nutritional gaps, supports immune health, and enhances overall vitality and wellness.</p>
+                    <h5 style="color: #f36100; margin-bottom: 10px;">Weight / Volume</h5>
+                    <p style="font-weight: bold; margin-bottom: 20px;">90 Tablets</p>
+                    <div class="price mb-3" style="color: #f36100; font-size: 1.5rem; font-weight: 700;">RM 45.00</div>
+                    <button type="button" class="primary-btn" style="border:none; width: 80%;">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Omega-3 Modal -->
+    <div class="modal fade" id="modal-omega" tabindex="-1" role="dialog" aria-labelledby="modalOmegaLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content" style="background: #151515; border: 1px solid #f36100; color: #fff;">
+                <div class="modal-header" style="border-bottom: 1px solid #333;">
+                    <h5 class="modal-title" id="modalOmegaLabel" style="color: #ffffff;">Omega-3 Fish Oil</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="color: #fff;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/shop/omega3.png" alt="Omega-3" class="img-fluid mb-3" style="max-height: 250px;">
+                    <h5 style="color: #f36100; margin-bottom: 10px;">Benefits</h5>
+                    <p>Essential fatty acids that support heart health, joint flexibility, and brain function.</p>
+                    <h5 style="color: #f36100; margin-bottom: 10px;">Weight / Volume</h5>
+                    <p style="font-weight: bold; margin-bottom: 20px;">120 Softgels</p>
+                    <div class="price mb-3" style="color: #f36100; font-size: 1.5rem; font-weight: 700;">RM 55.00</div>
+                    <button type="button" class="primary-btn" style="border:none; width: 80%;">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ZMA Modal -->
+    <div class="modal fade" id="modal-zma" tabindex="-1" role="dialog" aria-labelledby="modalZmaLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content" style="background: #151515; border: 1px solid #f36100; color: #fff;">
+                <div class="modal-header" style="border-bottom: 1px solid #333;">
+                    <h5 class="modal-title" id="modalZmaLabel" style="color: #ffffff;">ZMA</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="color: #fff;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/shop/zma.png" alt="ZMA" class="img-fluid mb-3" style="max-height: 250px;">
+                    <h5 style="color: #f36100; margin-bottom: 10px;">Benefits</h5>
+                    <p>Zinc, Magnesium, and B6 blend to support deep sleep, recovery, and testosterone levels.</p>
+                    <h5 style="color: #f36100; margin-bottom: 10px;">Weight / Volume</h5>
+                    <p style="font-weight: bold; margin-bottom: 20px;">90 Capsules</p>
+                    <div class="price mb-3" style="color: #f36100; font-size: 1.5rem; font-weight: 700;">RM 65.00</div>
+                    <button type="button" class="primary-btn" style="border:none; width: 80%;">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Casein Modal -->
+    <div class="modal fade" id="modal-casein" tabindex="-1" role="dialog" aria-labelledby="modalCaseinLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content" style="background: #151515; border: 1px solid #f36100; color: #fff;">
+                <div class="modal-header" style="border-bottom: 1px solid #333;">
+                    <h5 class="modal-title" id="modalCaseinLabel" style="color: #ffffff;">Casein Protein</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="color: #fff;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/shop/casein.png" alt="Casein" class="img-fluid mb-3" style="max-height: 250px;">
+                    <h5 style="color: #f36100; margin-bottom: 10px;">Benefits</h5>
+                    <p>Slow-digesting protein source ideal for taking before bed to fuel muscle repair overnight.</p>
+                    <h5 style="color: #f36100; margin-bottom: 10px;">Weight / Volume</h5>
+                    <p style="font-weight: bold; margin-bottom: 20px;">1.8 kg (4 lbs)</p>
+                    <div class="price mb-3" style="color: #f36100; font-size: 1.5rem; font-weight: 700;">RM 160.00</div>
+                    <button type="button" class="primary-btn" style="border:none; width: 80%;">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section Begin -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row">
+                <!-- Logo / About -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="footer-about">
+                        <a href="index.html"><img src="img/logo.png" alt="GoFit Logo" style="max-width:120px;"></a>
+                        <p>Helping you stay fit, healthy, and confident with personalized training and support.</p>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-3 col-sm-6">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="fitness_plans.html">Fitness Plans</a></li>
+                        <li><a href="booking.html">Book Class</a></li>
+                        <li><a href="timetable.html">Class Timetable</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Shop & Policies -->
+                <div class="col-md-3 col-sm-6">
+                    <h4>Shop & Policies</h4>
+                    <ul>
+                        <li><a href="supplements.html">Supplements & Protein</a></li>
+                        <li><a href="merchandise.html">Merchandise</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="refund.html">Return & Refund Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="col-md-3 col-sm-6">
+                    <h4>Contact</h4>
+                    <p><a href="https://maps.google.com/maps?q=No.+20,+Jalan+51b/225,+Seksyen+51a,+46100+Petaling+Jaya,+Selangor"
+                            target="_blank" style="color: #c4c4c4;">No. 20, Jalan 51b/225, Seksyen 51a, 46100 Petaling
+                            Jaya, Selangor</a></p>
+                    <p>
+                        <a href="tel:01123456789" style="color: #c4c4c4;">011-23456789</a> |
+                        <a href="tel:01223456789" style="color: #c4c4c4;">012-23456789</a>
+                    </p>
+                    <p><a href="mailto:support.GoFit@gmail.com" style="color: #c4c4c4;">support.GoFit@gmail.com</a></p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/"><i class="fa fa-facebook"></i></a>
+                        <a href="https://www.youtube.com/"><i class="fa fa-youtube-play"></i></a>
+                        <a href="https://www.instagram.com/accounts/login/?hl=en"><i class="fa fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mt-3">
+                <div class="col-12 text-center">
+                    <p>&copy;
+                        <script>document.write(new Date().getFullYear());</script> GoFit. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer Section End -->
+
+
+    <!-- Search model Begin -->
+    <div class="search-model">
+        <div class="h-100 d-flex align-items-center justify-content-center">
+            <div class="search-close-switch">+</div>
+            <form class="search-model-form">
+                <input type="text" id="search-input" placeholder="Search here.....">
+            </form>
+        </div>
+    </div>
+    <!-- Search model end -->
+
+    <!-- Js Plugins -->
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/masonry.pkgd.min.js"></script>
+    <script src="js/jquery.barfiller.js"></script>
+    <script src="js/jquery.slicknav.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+
+    <script>
+        $(document).ready(function () {
+            // Helper function to add item
+            function addToCart(name, price, image, size) {
+                if (!name || isNaN(price)) return;
+
+                const id = name.replace(/\s+/g, '-').toLowerCase();
+                Cart.addItem({
+                    id: id,
+                    name: name,
+                    price: price,
+                    image: image,
+                    size: size
+                });
+            }
+
+            // Bind 'Add to Cart' buttons inside Modals
+            $('.modal .primary-btn').on('click', function () {
+                const modal = $(this).closest('.modal-content');
+
+                // Extract data from the modal
+                const name = modal.find('.modal-title').text();
+                const priceText = modal.find('.price').text();
+                const price = parseFloat(priceText.replace('RM', '').trim());
+                const image = modal.find('img').attr('src');
+
+                // Supplements currently don't have size/options in HTML, passing null
+                addToCart(name, price, image, null);
+
+                // Close the modal
+                $(this).closest('.modal').modal('hide');
+            });
+
+            // If there are any direct 'Add to Cart' buttons on the grid (fallback)
+            $('.merchandise-section .product-item .primary-btn').on('click', function (e) {
+                const btn = $(this);
+                // Ignore 'See Details' buttons as they trigger modals
+                if (btn.text().trim() === 'See Details') return;
+
+                e.preventDefault();
+                const card = btn.closest('.product-item');
+                const name = card.find('h5').text();
+                const priceText = card.find('.price').text();
+                const price = parseFloat(priceText.replace('RM', '').trim());
+                const image = card.find('img').attr('src');
+
+                addToCart(name, price, image, null);
+            });
+        });
+    </script>
+</body>
+
+</html>

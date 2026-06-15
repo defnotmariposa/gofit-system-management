@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Gym Template">
+    <meta name="keywords" content="Gym, unica, creative, html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Merchandise | GoFit</title>
+    <meta name="description" content="GoFit Gym: Fitness plans, class booking, progress tracking, and fitness shop">
+    <meta name="keywords" content="GoFit, gym, fitness, workout, classes, supplements, merchandise">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css?family=Muli:300,400,500,600,700,800,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Oswald:300,400,500,600,700&display=swap" rel="stylesheet">
+
+    <!-- Css Styles -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
+    <link rel="stylesheet" href="css/font-awesome.min.css" type="text/css">
+    <link rel="stylesheet" href="css/flaticon.css" type="text/css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css" type="text/css">
+    <link rel="stylesheet" href="css/barfiller.css" type="text/css">
+    <link rel="stylesheet" href="css/magnific-popup.css" type="text/css">
+    <link rel="stylesheet" href="css/slicknav.min.css" type="text/css">
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <script src="js/auth.js"></script>
+</head>
+
+<body>
+    <!-- Page Preloder -->
+    <div id="preloder">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Offcanvas Menu Section Begin -->
+    <div class="offcanvas-menu-overlay"></div>
+    <div class="offcanvas-menu-wrapper">
+        <div class="canvas-close">
+            <i class="fa fa-close"></i>
+        </div>
+        <div class="canvas-search search-switch">
+            <i class="fa fa-search"></i>
+        </div>
+        <nav class="canvas-menu mobile-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">Fitness Plan</a>
+                    <ul class="dropdown">
+                        <li><a href="fitness-plans.html">Fitness Plans</a></li>
+                        <li><a href="classes-booking.html">Book Class</a></li>
+                    </ul>
+                </li>
+                <li><a href="timetable.html">Class Timetable</a>
+                </li>
+                <li><a href="#">Shop With Us</a>
+                    <ul class="dropdown">
+                        <li><a href="supplements.html">Supplements & Protein</a></li>
+                        <li><a href="merchandise.html">Merchandise</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+        <div id="mobile-menu-wrap"></div>
+        <div class="canvas-social">
+            <a href="https://www.facebook.com/"><i class="fa fa-facebook"></i></a>
+            <a href="https://www.youtube.com/"><i class="fa fa-youtube-play"></i></a>
+            <a href="https://www.instagram.com/accounts/login/?hl=en"><i class="fa fa-instagram"></i></a>
+        </div>
+    </div>
+    <!-- Offcanvas Menu Section End -->
+
+    <!-- Header Section Begin -->
+    <header class="header-section">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="logo">
+                        <a href="./index.html">
+                            <img src="img/logo.png" alt="">
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <nav class="nav-menu">
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="fitness_plans.html">Fitness Plan</a>
+                                <ul class="dropdown">
+                                    <li><a href="fitness_plans.html">Fitness Plans</a></li>
+                                    <li><a href="booking.html">Book a Class</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="timetable.html">Class Timetable</a>
+                            </li>
+                            <li class="active"><a href="supplements.html">Shop With Us</a>
+                                <ul class="dropdown">
+                                    <li><a href="supplements.html">Supplements & Protein</a></li>
+                                    <li class="active"><a href="merchandise.html">Merchandise</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </nav>
+
+                </div>
+                <div class="col-lg-3">
+                    <div class="top-option">
+                        <div class="to-search search-switch">
+                            <i class="fa fa-search"></i>
+                        </div>
+                        <div class="to-social">
+                            <a href="cart.html" style="position: relative; margin-right: 15px;">
+                                <i class="fa fa-shopping-cart"></i>
+                                <span id="cart-count"
+                                    style="display: none; position: absolute; top: -8px; right: -10px; background: #f36100; color: #fff; font-size: 10px; padding: 2px 5px; border-radius: 50%;">0</span>
+                            </a>
+                            <a href="customer.html" class="user-login"><i class="fa fa-user"></i></a>
+                            <a href="#" onclick="Auth.logout(); return false;"
+                                style="margin-left: 15px; color: #fff;"><i class="fa fa-sign-out"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="canvas-open">
+                <i class="fa fa-bars"></i>
+            </div>
+        </div>
+    </header>
+    <!-- Header End -->
+
+    <!-- Breadcrumb Section Begin -->
+    <section class="breadcrumb-section set-bg" data-setbg="img/breadcrumb/merch-bg.png">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <div class="breadcrumb-text">
+                        <h2>Merchandise</h2>
+                        <div class="bt-option">
+                            <a href="./index.html">Home</a>
+                            <a href="#">Shop</a>
+                            <span>Merchandise</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Breadcrumb Section End -->
+
+    <!-- Merchandise Section Begin -->
+    <section class="merchandise-section spad">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="section-title">
+                        <span>GoFit</span>
+                        <h2>Merchandise</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <!-- Towel -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-item">
+                        <div class="pi-pic">
+                            <a href="#" data-toggle="modal" data-target="#modal-towel">
+                                <img src="img/shop/towel.png" alt="GoFit Towel" class="merch-img">
+                            </a>
+                        </div>
+                        <div class="pi-text">
+                            <h5>GoFit Towel</h5>
+                            <div class="price">RM 35.00</div>
+                            <a href="#" class="primary-btn" data-toggle="modal" data-target="#modal-towel">Add to
+                                Cart</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Sandals -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-item">
+                        <div class="pi-pic">
+                            <a href="#" data-toggle="modal" data-target="#modal-sandals">
+                                <img src="img/shop/sandals.png" alt="Gym Sandals" class="merch-img">
+                            </a>
+                        </div>
+                        <div class="pi-text">
+                            <h5>Gym Sandals</h5>
+                            <div class="price">RM 45.00</div>
+                            <a href="#" class="primary-btn" data-toggle="modal" data-target="#modal-sandals">Add to
+                                Cart</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Dumbbell 1kg -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-item">
+                        <div class="pi-pic">
+                            <img src="img/shop/dumbbell_1kg.png" alt="Dumbbell 1kg" class="merch-img">
+                        </div>
+                        <div class="pi-text">
+                            <h5>Dumbbell 1kg</h5>
+                            <div class="price">RM 17.00</div>
+                            <a href="#" class="primary-btn">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Dumbbell 5kg -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-item">
+                        <div class="pi-pic">
+                            <img src="img/shop/dumbbell_5kg.png" alt="Dumbbell 5kg" class="merch-img">
+                        </div>
+                        <div class="pi-text">
+                            <h5>Dumbbell 5kg</h5>
+                            <div class="price">RM 25.00</div>
+                            <a href="#" class="primary-btn">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Dumbbell 10kg -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-item">
+                        <div class="pi-pic">
+                            <img src="img/shop/dumbbell_10kg.png" alt="Dumbbell 10kg" class="merch-img">
+                        </div>
+                        <div class="pi-text">
+                            <h5>Dumbbell 10kg</h5>
+                            <div class="price">RM 45.00</div>
+                            <a href="#" class="primary-btn">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Bottle -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-item">
+                        <div class="pi-pic">
+                            <a href="#" data-toggle="modal" data-target="#modal-bottle">
+                                <img src="img/shop/bottle.png" alt="Water Bottle" class="merch-img">
+                            </a>
+                        </div>
+                        <div class="pi-text">
+                            <h5>Water Bottle</h5>
+                            <div class="price">RM 32.00</div>
+                            <a href="#" class="primary-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Jersey -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-item">
+                        <div class="pi-pic">
+                            <a href="#" data-toggle="modal" data-target="#modal-jersey">
+                                <img src="img/shop/jersey.png" alt="T-Shirt Jersey" class="merch-img">
+                            </a>
+                        </div>
+                        <div class="pi-text">
+                            <h5>T-Shirt Jersey</h5>
+                            <div class="price">RM 48.00</div>
+                            <a href="#" class="primary-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Pants -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-item">
+                        <div class="pi-pic">
+                            <a href="#" data-toggle="modal" data-target="#modal-pants">
+                                <img src="img/shop/pants.png" alt="Fitness Pants" class="merch-img">
+                            </a>
+                        </div>
+                        <div class="pi-text">
+                            <h5>Fitness Pants</h5>
+                            <div class="price">RM 38.00</div>
+                            <a href="#" class="primary-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Socks -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-item">
+                        <div class="pi-pic">
+                            <a href="#" data-toggle="modal" data-target="#modal-socks">
+                                <img src="img/shop/socks.png" alt="Sport Socks" class="merch-img">
+                            </a>
+                        </div>
+                        <div class="pi-text">
+                            <h5>Sport Socks</h5>
+                            <div class="price">RM 20.00</div>
+                            <a href="#" class="primary-btn">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Merchandise Section End -->
+
+    <!-- Modals -->
+    <!-- Towel Modal -->
+    <div class="modal fade" id="modal-towel" tabindex="-1" role="dialog" aria-labelledby="modalTowelLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content" style="background: #151515; border: 1px solid #f36100; color: #fff;">
+                <div class="modal-header" style="border-bottom: 1px solid #333;">
+                    <h5 class="modal-title" id="modalTowelLabel" style="color: #ffffff;">GoFit Towel</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="color: #fff;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/shop/towel.png" alt="GoFit Towel" class="img-fluid mb-3" style="max-height: 250px;">
+                    <p>High quality microfiber towel for your workouts.</p>
+                    <div class="price mb-3" style="color: #f36100; font-size: 1.5rem; font-weight: 700;">RM 35.00</div>
+                    <select class="form-control mb-3" style="width: 80%; margin: 0 auto;">
+                        <option value="">Select Size</option>
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                    </select>
+                    <button type="button" class="primary-btn" style="border:none; width: 80%;">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sandals Modal -->
+    <div class="modal fade" id="modal-sandals" tabindex="-1" role="dialog" aria-labelledby="modalSandalsLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content" style="background: #151515; border: 1px solid #f36100; color: #fff;">
+                <div class="modal-header" style="border-bottom: 1px solid #333;">
+                    <h5 class="modal-title" id="modalSandalsLabel" style="color: #ffffff;">Gym Sandals</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="color: #fff;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/shop/sandals.png" alt="Gym Sandals" class="img-fluid mb-3" style="max-height: 250px;">
+                    <p>Comfortable and non-slip sandals for post-workout.</p>
+                    <div class="price mb-3" style="color: #f36100; font-size: 1.5rem; font-weight: 700;">RM 45.00</div>
+                    <select class="form-control mb-3" style="width: 80%; margin: 0 auto;">
+                        <option value="">Select Size</option>
+                        <option value="34">34</option>
+                        <option value="35">35</option>
+                        <option value="36">36</option>
+                        <option value="37">37</option>
+                        <option value="38">38</option>
+                        <option value="39">39</option>
+                        <option value="40">40</option>
+                        <option value="41">41</option>
+                        <option value="42">42</option>
+                        <option value="43">43</option>
+                        <option value="44">44</option>
+                        <option value="45">45</option>
+                    </select>
+                    <button type="button" class="primary-btn" style="border:none; width: 80%;">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottle Modal -->
+    <div class="modal fade" id="modal-bottle" tabindex="-1" role="dialog" aria-labelledby="modalBottleLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content" style="background: #151515; border: 1px solid #f36100; color: #fff;">
+                <div class="modal-header" style="border-bottom: 1px solid #333;">
+                    <h5 class="modal-title" id="modalBottleLabel" style="color: #ffffff;">Water Bottle</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="color: #fff;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/shop/bottle.png" alt="Water Bottle" class="img-fluid mb-3" style="max-height: 250px;">
+                    <p>Durable water bottle to keep you hydrated.</p>
+                    <div class="price mb-3" style="color: #f36100; font-size: 1.5rem; font-weight: 700;">RM 32.00</div>
+                    <select class="form-control mb-3" style="width: 80%; margin: 0 auto;">
+                        <option value="">Select Volume</option>
+                        <option value="500ml">500 ml</option>
+                        <option value="1L">1 Liter</option>
+                        <option value="1.5L">1.5 Liter</option>
+                    </select>
+                    <button type="button" class="primary-btn" style="border:none; width: 80%;">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Jersey Modal -->
+    <div class="modal fade" id="modal-jersey" tabindex="-1" role="dialog" aria-labelledby="modalJerseyLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content" style="background: #151515; border: 1px solid #f36100; color: #fff;">
+                <div class="modal-header" style="border-bottom: 1px solid #333;">
+                    <h5 class="modal-title" id="modalJerseyLabel" style="color: #ffffff;">T-Shirt Jersey</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="color: #fff;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/shop/jersey.png" alt="T-Shirt Jersey" class="img-fluid mb-3"
+                        style="max-height: 250px;">
+                    <p>Breathable fabric, perfect for intense training.</p>
+                    <div class="price mb-3" style="color: #f36100; font-size: 1.5rem; font-weight: 700;">RM 48.00</div>
+                    <select class="form-control mb-3" style="width: 80%; margin: 0 auto;">
+                        <option value="">Select Size</option>
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                        <option value="XXL">XXL</option>
+                        <option value="XXXL">XXXL</option>
+                    </select>
+                    <button type="button" class="primary-btn" style="border:none; width: 80%;">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pants Modal -->
+    <div class="modal fade" id="modal-pants" tabindex="-1" role="dialog" aria-labelledby="modalPantsLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content" style="background: #151515; border: 1px solid #f36100; color: #fff;">
+                <div class="modal-header" style="border-bottom: 1px solid #333;">
+                    <h5 class="modal-title" id="modalPantsLabel" style="color: #ffffff;">Fitness Pants</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="color: #fff;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/shop/pants.png" alt="Fitness Pants" class="img-fluid mb-3" style="max-height: 250px;">
+                    <p>Flexible and comfortable pants for any activity.</p>
+                    <div class="price mb-3" style="color: #f36100; font-size: 1.5rem; font-weight: 700;">RM 38.00</div>
+                    <select class="form-control mb-3" style="width: 80%; margin: 0 auto;">
+                        <option value="">Select Size</option>
+                        <option value="34">34</option>
+                        <option value="35">35</option>
+                        <option value="36">36</option>
+                        <option value="37">37</option>
+                        <option value="38">38</option>
+                        <option value="39">39</option>
+                        <option value="40">40</option>
+                        <option value="41">41</option>
+                        <option value="42">42</option>
+                        <option value="43">43</option>
+                        <option value="44">44</option>
+                        <option value="45">45</option>
+                    </select>
+                    <button type="button" class="primary-btn" style="border:none; width: 80%;">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Socks Modal -->
+    <div class="modal fade" id="modal-socks" tabindex="-1" role="dialog" aria-labelledby="modalSocksLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content" style="background: #151515; border: 1px solid #f36100; color: #fff;">
+                <div class="modal-header" style="border-bottom: 1px solid #333;">
+                    <h5 class="modal-title" id="modalSocksLabel" style="color: #ffffff;">Sport Socks</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="color: #fff;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/shop/socks.png" alt="Sport Socks" class="img-fluid mb-3" style="max-height: 250px;">
+                    <p>Breathable socks to keep your feet refreshing.</p>
+                    <div class="price mb-3" style="color: #f36100; font-size: 1.5rem; font-weight: 700;">RM 20.00</div>
+                    <select class="form-control mb-3" style="width: 80%; margin: 0 auto;">
+                        <option value="">Select Size</option>
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                    </select>
+                    <button type="button" class="primary-btn" style="border:none; width: 80%;">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section Begin -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row">
+                <!-- Logo / About -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="footer-about">
+                        <a href="index.html"><img src="img/logo.png" alt="GoFit Logo" style="max-width:120px;"></a>
+                        <p>Helping you stay fit, healthy, and confident with personalized training and support.</p>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-3 col-sm-6">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="fitness_plans.html">Fitness Plans</a></li>
+                        <li><a href="booking.html">Book Class</a></li>
+                        <li><a href="timetable.html">Class Timetable</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Shop & Policies -->
+                <div class="col-md-3 col-sm-6">
+                    <h4>Shop & Policies</h4>
+                    <ul>
+                        <li><a href="supplements.html">Supplements & Protein</a></li>
+                        <li><a href="merchandise.html">Merchandise</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="refund.html">Return & Refund Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="col-md-3 col-sm-6">
+                    <h4>Contact</h4>
+                    <p><a href="https://maps.google.com/maps?q=No.+20,+Jalan+51b/225,+Seksyen+51a,+46100+Petaling+Jaya,+Selangor"
+                            target="_blank" style="color: #c4c4c4;">No. 20, Jalan 51b/225, Seksyen 51a, 46100 Petaling
+                            Jaya, Selangor</a></p>
+                    <p>
+                        <a href="tel:01123456789" style="color: #c4c4c4;">011-23456789</a> |
+                        <a href="tel:01223456789" style="color: #c4c4c4;">012-23456789</a>
+                    </p>
+                    <p><a href="mailto:support.GoFit@gmail.com" style="color: #c4c4c4;">support.GoFit@gmail.com</a></p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/"><i class="fa fa-facebook"></i></a>
+                        <a href="https://www.youtube.com/"><i class="fa fa-youtube-play"></i></a>
+                        <a href="https://www.instagram.com/accounts/login/?hl=en"><i class="fa fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mt-3">
+                <div class="col-12 text-center">
+                    <p>&copy;
+                        <script>document.write(new Date().getFullYear());</script> GoFit. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer Section End -->
+
+
+    <!-- Search model Begin -->
+    <div class="search-model">
+        <div class="h-100 d-flex align-items-center justify-content-center">
+            <div class="search-close-switch">+</div>
+            <form class="search-model-form">
+                <input type="text" id="search-input" placeholder="Search here.....">
+            </form>
+        </div>
+    </div>
+    <!-- Search model end -->
+
+    <!-- Js Plugins -->
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/masonry.pkgd.min.js"></script>
+    <script src="js/jquery.barfiller.js"></script>
+    <script src="js/jquery.slicknav.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+
+    <script>
+        $(document).ready(function () {
+            // Bind 'Add to cart' buttons (both direct and inside modals)
+
+            // Helper function to add item
+            function addToCart(name, price, image, size) {
+                const id = name.replace(/\s+/g, '-').toLowerCase();
+                Cart.addItem({
+                    id: id,
+                    name: name,
+                    price: price,
+                    image: image,
+                    size: size
+                });
+            }
+
+            // 1. Buttons in grid
+            $('.merchandise-section .product-item .primary-btn').on('click', function (e) {
+                // Do not prevent default if it's opening a modal
+                const btn = $(this);
+                if (btn.attr('data-toggle') === 'modal') {
+                    // Let bootstrap handle the modal
+                    return;
+                }
+            });
+
+            // 2. Buttons in modals
+            $('.modal .primary-btn').on('click', function () {
+                const modal = $(this).closest('.modal-content');
+                const name = modal.find('.modal-title').text();
+                const priceText = modal.find('.price').text();
+                const price = parseFloat(priceText.replace('RM', '').trim());
+                const image = modal.find('img').attr('src');
+
+                // Get selected size/option
+                const select = modal.find('select');
+                let size = null;
+                if (select.length > 0) {
+                    size = select.val();
+                    if (size === "") {
+                        alert("Please select an option.");
+                        return;
+                    }
+                }
+
+                if (name && price) {
+                    addToCart(name, price, image, size);
+                    // Close modal
+                    $(this).closest('.modal').modal('hide');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
